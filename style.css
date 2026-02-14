@@ -1,0 +1,52 @@
+h1, p{
+    text-align: center;
+}
+
+/*USING GRID*/
+/*
+.my_gallery{
+  display: grid;  
+  gap: 15px;
+  width: 600px;
+  margin: auto;
+  grid-template-areas: 
+  "item1  item2  item3  item4"
+  "item5  item6  item7  item8";
+}
+
+.my_gallery img{
+  width: 100%;
+  border-radius: 10px;
+}
+  */
+
+
+/*USING FLEX*/
+/*   
+.my_gallery{
+  display: flex;
+  flex-wrap: wrap;
+  width: 600px;
+  margin: auto;
+  gap: 15px;
+}
+
+.my_gallery img{
+  width: calc(25% - 15px); 
+  border-radius: 10px;
+} */
+
+
+/*USING INLINE-BLOCK*/
+
+.my_gallery{
+  width: 600px;
+  margin: auto;
+}
+
+.my_gallery img{
+  width: 22%;
+  margin: 1%;
+  display: inline-block;
+  border-radius: 10px;
+}
